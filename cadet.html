@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadet Application</title>
+
+    <style>
+        body {
+            background-color: #e6ffe6;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 60%;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkgreen;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 6px;
+            margin-top: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            width: 100%;
+            background-color: darkgreen;
+            color: white;
+            border: none;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Cadet Application Form</h1>
+
+    <p>
+        Eligibility Requirements:
+        <br>• KCSE mean grade: <b>B Plain</b>
+        <br>• C+ in Mathematics, Physics, and English
+        <br>• Age between 18 and 26 years
+        <br>• Height: 6 feet and above
+        <br>• No diseases
+        <br>• No tattoos
+    </p>
+
+    <form>
+        <label>Age:</label>
+        <input type="number" required>
+
+        <label>KCSE Mean Grade:</label>
+        <input type="text" required>
+
+        <label>Math Grade:</label>
+        <input type="text" required>
+
+        <label>Physics Grade:</label>
+        <input type="text" required>
+
+        <label>English Grade:</label>
+        <input type="text" required>
+
+        <label>Height (feet):</label>
+        <input type="number" required>
+
+        <label>Any Disease?</label>
+        <select>
+            <option>No</option>
+            <option>Yes</option>
+        </select>
+
+        <label>Any Tattoo?</label>
+        <select>
+            <option>No</option>
+            <option>Yes</option>
+        </select>
+
+        <button type="submit">Apply</button>
+    </form>
+</div>
+
+</body>
+</html>
